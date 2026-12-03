@@ -20,7 +20,7 @@ Or copy `SKILL.md`, `references/`, `assets/`, and `scripts/` into your local `.c
 
 ## Run the Frontend Code Check
 
-    node scripts/check-frontend.mjs ./public
+    node scripts/check-frontend.js ./public
 
 ## Structure
 
@@ -36,7 +36,7 @@ Or copy `SKILL.md`, `references/`, `assets/`, and `scripts/` into your local `.c
     │   ├── architecture-and-dom.md
     │   └── async-search-and-perf.md
     └── scripts/
-        └── check-frontend.mjs
+        └── check-frontend.js
 
 ## License
 
