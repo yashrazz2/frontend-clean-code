@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-import { readdirSync, readFileSync, statSync } from "node:fs";
-import { extname, join } from "node:path";
+const { readdirSync, readFileSync, statSync } = require("node:fs");
+const { extname, join } = require("node:path");
 
 const TARGET_DIR = process.argv[2] || ".";
 const EXTENSIONS = new Set([".html", ".js", ".mjs", ".ts", ".tsx", ".jsx"]);
@@ -18,8 +18,8 @@ const RULES = [
     exts: new Set([".js", ".mjs", ".ts", ".tsx", ".jsx"]),
   },
   {
-    name: "TypeScript any or @ts-ignore suppression",
-    regex: /:\s*any\b|@ts-ignore\b/g,
+    name: "TypeScript any, @ts-ignore, or @ts-nocheck suppression",
+    regex: /:\s*any\b|@ts-(ignore|nocheck)\b/g,
     exts: new Set([".ts", ".tsx"]),
   },
   {
